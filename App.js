@@ -179,7 +179,7 @@ export default function App() {
                     </Text>
                     <Text style={styles.historyQuestion}>{item.question}</Text>
                     <Text style={styles.historyDetail}>
-                      Opción: {String.fromCharCode(65 + item.choiceIndex)} -{" "}
+                      Elección: {String.fromCharCode(65 + item.choiceIndex)} -{" "}
                       {item.option}
                     </Text>
                     <Text
